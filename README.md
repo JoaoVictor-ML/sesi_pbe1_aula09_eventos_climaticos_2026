@@ -35,6 +35,18 @@ O banco de dados `registros_climaticos` possui duas tabelas principais:
 
 A tabela `evento` possui uma chave estrangeira (`usuarioId`) que estabelece o relacionamento com a tabela `usuario`.
 
+### MER DER Conceitual
+
+Representação conceitual das entidades, atributos e relacionamentos do banco de dados.
+
+![MER DER Conceitual](docs/mer_der_conceitual.png)
+
+### Diagrama UML
+
+Representação da estrutura e organização do sistema por meio de UML.
+
+![Diagrama UML](docs/uml_dc.png)
+
 ### Níveis de impacto
 
 | Nível | Descrição |
